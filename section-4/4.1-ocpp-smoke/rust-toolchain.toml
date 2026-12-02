@@ -1,0 +1,6 @@
+# Pins the toolchain so every machine (and CI) builds with the same compiler.
+# 1.99.1 is the version installed on this machine. The starter kit's "approved"
+
+[toolchain]
+channel = "1.99.1"
+components = ["rustfmt", "clippy"]

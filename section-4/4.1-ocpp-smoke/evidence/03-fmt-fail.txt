@@ -1,0 +1,12 @@
+# Deliberate defect 1: formatting (src/lib.rs, match arm written as  2=>Some( "CALL" ),)
+$ cargo fmt --check
+Diff in …/ocpp-smoke/src/lib.rs:8:
+ /// `2` is a request (CALL), `3` a normal answer (CALLRESULT), `4` an error answer (CALLERROR).
+ pub fn message_type_name(message_type_id: u8) -> Option<&'static str> {
+     match message_type_id {
+-        2=>Some( "CALL" ),
++        2 => Some("CALL"),
+         3 => Some("CALLRESULT"),
+         4 => Some("CALLERROR"),
+         _ => None,
+[exit code: 1]

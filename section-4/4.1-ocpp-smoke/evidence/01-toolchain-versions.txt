@@ -1,0 +1,17 @@
+# Toolchain versions, recorded 2026-11-04T13:18Z on Linux x86_64
+$ rustc --version
+info: syncing channel updates for 1.99.1-x86_64-unknown-linux-gnu
+info: latest update on 2026-10-15 for version 1.99.1 (58cf8f9c3 2026-10-13)
+info: downloading 6 components
+warn: the missing active toolchain `1.99.1-x86_64-unknown-linux-gnu` has been auto-installed
+warn: this might cause rustup commands to take longer time to finish than expected
+info: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+$ cargo --version
+cargo 1.99.1 (5f94df478 2026-08-27)
+$ rustfmt --version
+rustfmt 1.10.0-stable (58cf8f9c35 2026-10-13)
+$ cargo clippy --version
+clippy 0.1.99 (58cf8f9c35 2026-10-13)
+$ rustup show active-toolchain
+1.99.1-x86_64-unknown-linux-gnu (overridden by '…/ocpp-smoke/rust-toolchain.toml')
