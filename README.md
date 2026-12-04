@@ -8,6 +8,7 @@ Aubin's coding work for the Clemios programme.
 |---|---|---|---|
 | 4.1 | [section-4/4.1-ocpp-smoke](section-4/4.1-ocpp-smoke) | Rust toolchain set up; a first crate that passes `fmt`, Clippy and tests, with before/after evidence | Rust |
 | 4.2 | [section-4/4.2-ocpp-frame-parser](section-4/4.2-ocpp-frame-parser) | Parse OCPP-J frames (CALL, CALLRESULT, CALLERROR, and OCPP 2.1 SEND, CALLRESULTERROR) into Rust types, with named errors and no panics | Rust |
+| 4.3 | [section-4/4.3-boot-notification](section-4/4.3-boot-notification) | Turn an OCPP 2.1 BootNotification into typed Rust structs (serde); three named library errors with `thiserror`; `anyhow` only in `main.rs` | Rust |
 
 Each task folder has:
 - `NOTES.md`: how to test, what each test expects, and design choices;

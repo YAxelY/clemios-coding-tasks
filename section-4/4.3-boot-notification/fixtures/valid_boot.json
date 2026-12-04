@@ -1,0 +1,1 @@
+[2, "boot-1", "BootNotification", {"reason": "PowerUp", "chargingStation": {"model": "AC-22", "vendorName": "AubinCharge", "serialNumber": "SN-0001", "firmwareVersion": "1.0.0", "modem": {"iccid": "8923700000000000001", "imsi": "624010000000001"}}}]
