@@ -1,0 +1,10 @@
+[package]
+name = "ocpp-schema-validation"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jsonschema = { version = "0.65.0", default-features = false }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
