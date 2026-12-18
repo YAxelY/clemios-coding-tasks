@@ -10,6 +10,7 @@ Aubin's coding work for the Clemios programme.
 | 4.2 | [section-4/4.2-ocpp-frame-parser](section-4/4.2-ocpp-frame-parser) | Parse OCPP-J frames (CALL, CALLRESULT, CALLERROR, and OCPP 2.1 SEND, CALLRESULTERROR) into Rust types, with named errors and no panics | Rust |
 | 4.3 | [section-4/4.3-boot-notification](section-4/4.3-boot-notification) | Turn an OCPP 2.1 BootNotification into typed Rust structs (serde); three named library errors with `thiserror`; `anyhow` only in `main.rs` | Rust |
 | 4.4 | [section-4/4.4-schema-validation](section-4/4.4-schema-validation) | Check OCPP 2.1 HeartbeatRequest and StatusNotificationRequest payloads against the official JSON schemas before serde; errors keep the keyword, path and property | Rust |
+| 4.5 | [section-4/4.5-sqlx-postgres](section-4/4.5-sqlx-postgres) | Training PostgreSQL (Docker) with sqlx: reversible migration, repository module, one transaction, `thiserror` errors (connection, query, duplicate key), 4 integration tests, and the Gateway-log vs Core-SQL boundary note | Rust |
 
 Each task folder has:
 - `NOTES.md`: how to test, what each test expects, and design choices;

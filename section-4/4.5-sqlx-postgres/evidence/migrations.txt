@@ -1,0 +1,8 @@
+== sqlx migrate run
+Applied 20261216125900/migrate create training readings (9.586207ms)
+== sqlx migrate revert
+Applied 20261216125900/revert create training readings (7.349058ms)
+== sqlx migrate run
+Applied 20261216125900/migrate create training readings (3.959343ms)
+== sqlx migrate info
+20261216125900/installed create training readings
